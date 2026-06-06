@@ -1,0 +1,23 @@
+{
+  "name": "Church",
+  "slug": "church",
+  "version": "1.0.0",
+  "description": "Full-featured church website with 19 content types. Sermon series, events with registration, small groups, ministries, giving, prayer wall, news, testimonies, kids programs, missions, photo gallery, and newsletter. Works for all Christian traditions.",
+  "icon": "C",
+  "verticals": ["church", "parish", "congregation", "chapel", "ministry"],
+  "author": {
+    "name": "ProWebStore",
+    "handle": "prowebstore",
+    "url": "https://prowebstore.online",
+    "github": "prowebstore-online"
+  },
+  "stats": {
+    "entities": 19,
+    "pages": 16,
+    "adminViews": 19,
+    "sampleRecords": 41,
+    "qualityTests": 35
+  },
+  "demo": "",
+  "sdkVersion": ">=0.1.0"
+}
